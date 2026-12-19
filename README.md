@@ -2,11 +2,9 @@
 
 ESP32 Camera manager using a simple CLI.
 
-## DEMO
+### DEMO
 
-Camera CLI is a complete Camera configurator around the ESP32 Cameras supported by [ESPNowCam library](https://github.com/hpsaturn/ESPNowCam). It is a project in progress, but you are able to configure and test all ESPNowCam features more easy using a CLI and manager that runs into the Camera:
-
-[![ESP32 Camera CLI](https://raw.githubusercontent.com/hpsaturn/ESPNowCam/refs/heads/master/pictures/esp32_camera_cli_preview.jpg)](https://github.com/hpsaturn/esp32-camera-cli)
+Camera CLI is a complete camera configurator around the ESP32 Cameras supported by [ESPNowCam library](https://github.com/hpsaturn/ESPNowCam). It is a project in progress, but you are able to configure and test all ESPNowCam features more easy using a CLI and manager that runs into the Camera:
 
 [![ESP32 Camera CLI Demo](https://img.youtube.com/vi/ibuKil7jjsg/maxresdefault.jpg)](https://youtu.be/ibuKil7jjsg)
 
@@ -51,7 +49,9 @@ setup:          enter to safe mode or camera setup
 target:         set the macaddress of the display target
 ```
 
-info command sample:
+[![ESP32 Camera CLI](https://raw.githubusercontent.com/hpsaturn/ESPNowCam/refs/heads/master/pictures/esp32_camera_cli_preview.jpg)](https://github.com/hpsaturn/esp32-camera-cli)
+
+### info command sample:
 
 ```bash
 camcli:$ info
